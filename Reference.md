@@ -2,7 +2,6 @@
 
 * [initialize](Reference#initialize)
 * [connect](Reference#connect)
-* [authenticate](Reference#authenticate)
 * [disconnect](Reference#disconnect)
 * [joinZone](Reference#joinzone)
 * [joinLobby](Reference#joinlobby)
@@ -54,20 +53,6 @@ secretKey - The secret key corresponding to the application key given when the a
 Initiates your connection with the WARP server. The result of the operation is provided in the onConnectDone callback of the ConnectionListener.
 
 **Parameters**
-
-**Returns**
-
-`void`
-
-#authenticate
-```javascript
-public void authenticate(String user)
-```
-Sends an authentication request to the WARP server with the given username string. This name must be unique amongst all users connected to the server at a given moment. Result is provided in the onAuthenticationDone callback of the ConnectionListener.
-
-**Parameters**
-
-`username - name of the user`
 
 **Returns**
 
