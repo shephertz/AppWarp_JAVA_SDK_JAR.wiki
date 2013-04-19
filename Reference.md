@@ -406,7 +406,7 @@ add your listener object on which callbacks will be invoked when a notification 
 ```javascript
    public void addConnectionRequestListener(ConnectionRequestListener listener)
 ```
-add your listener object on which callbacks will be invoked when a response from the server is received for connect, authenticate and disconnect APIs.
+add your listener object on which callbacks will be invoked when a response from the server is received for connect, joinZone and disconnect APIs.
 
 **Parameters**
 
