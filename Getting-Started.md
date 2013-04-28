@@ -17,13 +17,13 @@ After initialization, it is recommended that you implement and add a request lis
 * Notification Listener 
 
 ```html
-      WarpClient myGame = WarpClient.getInstance();  
+    WarpClient myGame = WarpClient.getInstance();  
     myGame.addConnectionRequestListener(new MyConnectionListener());  
-    myGame.connect();  
+    myGame.connectWithUserName("Jonathan");  
 ```
 
-The connection request listener callback will be invoked once the connection with the Warp server has been established. If this is successful,
-            you can go ahead and call the authenticate API by giving in the user name with which the client wishes to join the online application. Note that two
+The connection request listener callback will be invoked once the connection with the Warp server has been established with the given username. If this is successful,
+            you can go ahead and call the room/lobby APIs of your app zone. Note that two
             users can not be connected to the online application simultaneously. Here is a simple implementation of a request listener. 
 
 ```javascript
@@ -32,15 +32,8 @@ public class ConListen implements ConnectionRequestListener{
     @Override
     public void onConnectDone(ConnectEvent event) {
         if(event.getResult() == WarpResponseResultCode.SUCCESS){            
-			WarpClient game = WarpClient.getInstance().joinZone("Jonny");
+			System.out.println("yipee I have connected");
         }
-    }
-
-    @Override
-    public void onJoinZoneDone(ConnectEvent event) {        
-        if(event.getResult() == WarpResponseResultCode.SUCCESS){            
-            System.out.println("Yay! I am authenticated");
-        }        
     }
 
     @Override
