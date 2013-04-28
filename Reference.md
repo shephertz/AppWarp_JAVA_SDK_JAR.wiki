@@ -1,9 +1,8 @@
 **The individual methods available from WarpClient have been explained below.**
 
 * [initialize](Reference#initialize)
-* [connect](Reference#connect)
+* [connectWithUserName](Reference#connect)
 * [disconnect](Reference#disconnect)
-* [joinZone](Reference#joinzone)
 * [joinLobby](Reference#joinlobby)
 * [leaveLobby](Reference#leavelobby) 
 * [subscribeLobby](Reference#subscribelobby)
@@ -48,11 +47,13 @@ secretKey - The secret key corresponding to the application key given when the a
 
 #connect
 ```javascript
-  public void connect()
+  public void connectWithUserName(String username)
 ```
 Initiates your connection with the WARP server. The result of the operation is provided in the onConnectDone callback of the ConnectionListener.
 
 **Parameters**
+
+`username - Username of the player`
 
 **Returns**
 
@@ -65,20 +66,6 @@ Initiates your connection with the WARP server. The result of the operation is p
 Disconnects the connection with the WARP server. The result for this request will be provided in the onDisconnectDone callback of the ConnectionListener
 
 **Parameters**
-
-**Returns**
-
-`void`
-
-#joinZone
-```javascript
-    public void joinZone(String username)
-```
-Sends a join zone request to the server. Result of the request is provided in the onJoinZoneDone callback of the ConnectionRequestListener
-
-**Parameters**
-
-`username - Username of the player`
 
 **Returns**
 
