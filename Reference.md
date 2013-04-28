@@ -1,7 +1,7 @@
 **The individual methods available from WarpClient have been explained below.**
 
 * [initialize](Reference#initialize)
-* [connectWithUserName](Reference#connectWithUserName)
+* [connectWithUserName](Reference#connectwithusername)
 * [disconnect](Reference#disconnect)
 * [joinLobby](Reference#joinlobby)
 * [leaveLobby](Reference#leavelobby) 
