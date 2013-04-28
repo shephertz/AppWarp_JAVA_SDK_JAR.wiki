@@ -1,7 +1,7 @@
 **The individual methods available from WarpClient have been explained below.**
 
 * [initialize](Reference#initialize)
-* [connectWithUserName](Reference#connect)
+* [connectWithUserName](Reference#connectWithUserName)
 * [disconnect](Reference#disconnect)
 * [joinLobby](Reference#joinlobby)
 * [leaveLobby](Reference#leavelobby) 
@@ -45,7 +45,7 @@ secretKey - The secret key corresponding to the application key given when the a
 
 `void`
 
-#connect
+#connectWithUserName
 ```javascript
   public void connectWithUserName(String username)
 ```
