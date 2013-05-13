@@ -1,15 +1,13 @@
-AppWarp Java SDK
-==============
 [![](http://appwarp.shephertz.com/images/appwarp_logo.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/Reference)
 
-**WarpClient** provides an interface for applications to interact with the cloud services. It allows client side applications to connect, subscribe and manage server side rooms, lobbies and users. The APIs are developed to be used asynchronously, which means you simply add the corresponding request listeners to the WarpClient instance to receive responses and updates. This page describes to how to set up your connection with the cloud server and introduces API usage. For a complete API reference, please visit 
+AppWarp Java SDK
+==============
 
-[![](https://dl.dropboxusercontent.com/u/61084350/APIGuide.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/Reference)
+[![](https://dl.dropboxusercontent.com/u/61084350/SignUp.png)](https://apphq.shephertz.com/register?appwarp=true) [![](https://dl.dropboxusercontent.com/u/61084350/SignIn.png)](https://apphq.shephertz.com/) [![](https://dl.dropboxusercontent.com/u/61084350/DownloadSDK.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/)
 
-In order to use the various functions available, you will have to initialize and connect the instance of WarpClient. WarpClient is initialized by passing the apiKey and secretKey which you received after creating an app from AppHq (App42 management console). If you are not a registered App42 user, you can sign up here. 
+**WarpClient** provides an interface for applications to interact with the cloud services. It allows client side applications to connect, subscribe and manage server side rooms, lobbies and users. The APIs are developed to be used asynchronously, which means you simply add the corresponding request listeners to the WarpClient instance to receive responses and updates. This page describes to how to set up your connection with the cloud server and introduces API usage. For a complete API reference, please visit [this page](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/Reference).
 
-[![](https://dl.dropboxusercontent.com/u/61084350/SignUp.png)](https://apphq.shephertz.com/register?appwarp=true)
-
+In order to use the various functions available, you will have to initialize and connect the instance of WarpClient. WarpClient is initialized by passing the apiKey and secretKey which you received after creating an app from AppHq (App42 management console). If you are not a registered App42 user, you can sign up [here](https://apphq.shephertz.com/register?appwarp=true). 
 
 ```html
    	WarpClient.initialize("Your API Key", "Your Secret Key"); 
@@ -88,3 +86,5 @@ public void addNotificationListener(NotifyListener listener)
 ```
 
 Appwarp also allows you to set custom data for users and rooms through the methods setCustomUserData() and setCustomRoomData(). To retrieve the custom data and other information WarpClient comprises getLiveUserInfo() and getLiveRoomInfo() methods.
+
+[![](https://dl.dropboxusercontent.com/u/61084350/APIGuide.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/Reference) [![](https://dl.dropboxusercontent.com/u/61084350/ViewSample.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/tree/master/Sample) [![](https://dl.dropboxusercontent.com/u/61084350/FAQ.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/FAQ)
