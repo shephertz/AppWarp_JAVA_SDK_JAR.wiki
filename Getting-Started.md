@@ -5,7 +5,7 @@ AppWarp Java SDK
 
 In order to use the various functions available, you will have to initialize and connect the instance of WarpClient. WarpClient is initialized by passing the apiKey and secretKey which you received after creating an app from AppHq (App42 management console). If you are not a registered App42 user, you can sign up here. 
 
-[![](http://blogs.shephertz.com/wp-content/uploads/2013/05/Signup.jpg)](https://apphq.shephertz.com/register?appwarp=true)
+[![](https://dl.dropboxusercontent.com/u/61084350/SignUp.png)](https://apphq.shephertz.com/register?appwarp=true)
 
 
 ```html
