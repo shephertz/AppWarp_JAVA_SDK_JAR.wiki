@@ -55,6 +55,7 @@ Now select your app from the drop down as where indicated and click add room.
 ### STEP 8
 
 Enter the required information and click submit.
+
 ![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep3.png)
 
 ### STEP 9
