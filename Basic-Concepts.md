@@ -1,6 +1,10 @@
 * [Introduction](Basic-Concepts#appwarp-introduction)
+* [Together with App42](Basic-Concepts#using-app42-cloud-together-with-appwarp)
+* [Connecting with the cloud](Basic-Concepts#connecting-with-the-server)
 * [Rooms](Basic-Concepts#rooms)
-* [Together with App42](Basic-Concepts#using_app42_cloud_together_with_appwarp)
+* [Lobby](Basic-Concepts#lobby)
+* [Request/Response/Subscribe SDK model](Basic-Concepts#requestresponsesubscription-model)
+* [AppWarp Billing](Basic-Concepts#appwarp-billing)
 
 ### AppWarp Introduction
 
