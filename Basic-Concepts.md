@@ -43,9 +43,17 @@ This differentiation gives you another feature where in a user can observe a roo
 
 A lobby is a special kind of room which is automatically created when your app is created. It can be used to build experiences where users can hang around and chat with each other without actively playing in one of the game rooms and still being connected to your game in AppWarp. So if a user is unable to find a room to play in or is waiting for one of its buddies to join - he/she can wait in the lobby. Subscribing to a lobby is different than subscribing to a room. When a user subscribes to a lobby - it will in addition to the lobby specific notifications, also receive user join/leave and create/delete notifications from all other rooms as well. This is much like how in a real home, if you are in the lobby - you can see who is leaving and entering in the adjacent rooms. Similar to rooms, a user can not simultaneously be joined to a room and a lobby. If a user is joined to a lobby and then joins a room, it will be removed from the lobby. Using a lobby in your game is optional.
 
-### Request/Response/Notification Model
+### Request/Response/Subscription Model
 
 AppWarp client SDKs follow a request/response/notification asynchronous model. For each api request made from the client, a response is generated from the server. The responses are delivered on the corresponding request listeners registered with AppWarp client. This is using the standard [Observer Pattern](http://en.wikipedia.org/wiki/Observer_pattern). For example, the response for a room join request will be delivered as a event to the registered room request listeners.
 
 To receive notifications, one has to subscribe to the resource. Once subscribed, the server will send the notifications related to the resource to all the subscribed clients. On the client side, the SDK will deliver all the notifications it receives to the registered notification listeners (similar to request listeners) again using the standard [Observer Pattern](http://en.wikipedia.org/wiki/Observer_pattern). For example if you have subscribed a room and have added a notification listener to WarpClient, whenever a joined user sends a chat message, the OnChatReceived event on the notification listener will be invoked. The event has information about the the resource (room id in this case) which generated the event and the event data itself (chat message in this case).
 
+
+### AppWarp billing
+
+Details of our plans can be found on our [pricing page](http://appwarp.shephertz.com/pricing.php). In a nutshell, developers get billed based on their usage of AppWarp. As the primary cost driver is bandwidth, we bill developers based on the **number of messages** their app exchanges with the AppWarp server. So this is the sum of messages sent plus the number of messages received. 
+
+We identify your app through the API Key and Secret Key you use to initialize the SDK and the session (once connected) then gets associated with your app. We then sum over the messages exchanged during the lifetime  of the session and add them to your app's usage.
+
+We don't believe in billing based on **CCUs (Concurrently Connected Users)** as we feel this is unfair to the developers. For instance - if your game's average CCUs is 25 but occasionally on weekends your CCUs spike to 100, you will end up buying a 100 CCU package just for those couple of days in a month.
