@@ -1,3 +1,4 @@
+
 ### AppWarp Introduction
 
 AppWarp is a cloud container for your realtime multiplayer games and applications. It sandboxes applications based on their API keys. AppWarp client-side SDKs expose the powerful constructs for the application's users to interact in virtual rooms and lobbies. It provides APIs to perform operations such as joining a room, subscribing for notifications, sending chat messages and generic byte arrays to exchange game specific data. All this allows you to easily build real-time multiplayer applications such as card games, board games, first person shooter games etc.
@@ -23,11 +24,11 @@ The **room owner** property of a room can be used by developers to manage access
 
 There are two kinds of rooms in appwarp cloud (differ in their lifetime).
 
-### 1. Static room
+**1. Static room**
 
 These are the rooms that the developer can create from inside [AppHQ](http://apphq.shephertz.com) console (developer dashboard). Such rooms will **never get automatically destroyed** unless the developer deletes them through the console. These are particularly useful when you have a fixed number of rooms in your game.
 
-### 2. Dynamic room
+**2. Dynamic room**
 
 These are the rooms that are created by invoking the create room client SDK api. Such rooms **will automatically get destroyed** when the last joined user in such a room will leave. Or if a room is created and no one joins it for 60 seconds.
 
