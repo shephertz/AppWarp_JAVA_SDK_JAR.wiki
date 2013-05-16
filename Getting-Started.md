@@ -1,7 +1,6 @@
 [![](http://appwarp.shephertz.com/images/appwarp_logo.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/Reference)
 
-AppWarp Java SDK
-==============
+### AppWarp Java Family SDK Guide
 
 [![](https://dl.dropboxusercontent.com/u/61084350/SignUp.png)](https://apphq.shephertz.com/register?appwarp=true) [![](https://dl.dropboxusercontent.com/u/61084350/SignIn.png)](https://apphq.shephertz.com/) [![](https://dl.dropboxusercontent.com/u/61084350/DownloadSDK.png)](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/)
 
