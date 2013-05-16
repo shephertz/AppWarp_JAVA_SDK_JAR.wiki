@@ -13,6 +13,6 @@ This is a prerequisite to your game play. It establishes an authenticated sessio
 
 ### Rooms
 
-This is where all the game play happens. AppWarp SDK provides APIs to join/leave, subscribe/unsubscribe, edit room properties etc.
+This is where all the game play happens. AppWarp SDK provides APIs to join/leave, subscribe/unsubscribe, edit room properties etc. A user can at a time be present only in one room. So if a user joins a room and then requests to join another room - it will be removed from the former. The number of users in a room and other meta information about a room can be retrieved using the getLiveRoomInfo api. The maxUsers property of a room determines how many users a room can accomodate concurrently. There are two kinds of rooms
 
 
