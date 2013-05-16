@@ -50,13 +50,13 @@ Now you can create a room for your AppWarp app for players to join and exchange 
 
 Now select your app from the drop down as where indicated and click add room.
 
-![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep2.png)
+![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep3.png)
 
 
 ### STEP 8
 
 Click submit once done and a room is created for you. Note down its id for use in your code.
 
-![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep3.png)
+![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep4.png)
 
 
