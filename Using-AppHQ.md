@@ -1,4 +1,4 @@
-This wiki will describe the steps required to getting your API Key and Secret Key which is required to use the AppWarp and App42 cloud platforms.
+This wiki will describe the steps required to getting your API Key and Secret Key which is required to use the AppWarp and App42 cloud platforms. Steps 6-9 walk through on how to create a room for your AppWarp game.
 
 ### STEP 1
 
