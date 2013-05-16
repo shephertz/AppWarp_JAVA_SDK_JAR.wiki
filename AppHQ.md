@@ -45,3 +45,18 @@ Congratulations! You have successfully created an app on our platform. Note down
 Now you can create a room for your AppWarp app for players to join and exchange messages. Find the AppWarp tab in the left tab
 
 ![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep1.png)
+
+### STEP 7
+
+Now select your app from the drop down as where indicated and click add room.
+
+![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep2.png)
+
+
+### STEP 8
+
+Click submit once done and a room is created for you. Note down its id for use in your code.
+
+![AppHQ sign up](https://dl.dropboxusercontent.com/u/61084350/AppHQ/RoomStep3.png)
+
+
