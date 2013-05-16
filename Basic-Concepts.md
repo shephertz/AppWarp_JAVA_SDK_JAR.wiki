@@ -14,11 +14,33 @@ This is a prerequisite to your game play. It establishes an authenticated sessio
 ### Rooms
 
 This is where all the game play happens. AppWarp SDK provides APIs to join/leave, subscribe/unsubscribe, edit room properties etc. A user can at a time be present only in one room. So if a user joins a room and then requests to join another room - it will be removed from the former. The number of users in a room and other meta information about a room can be retrieved using the getLiveRoomInfo api. A room has three required static properties that are required at the time of its creation.
-The maxUsers property of a room determines how many users a room can accomodate concurrently. If a room is full, and a user tries to join it, the room join request will fail. 
-The room name property can be used by developers to give a user friendly display name associated with the room. 
-The owner property of a room can be used by developers to manage access to a room based on the locally connected user. For example only if the current user is the same as the owner of a room - allow it to delete the room. The implementation and usage of this room owner property is up to the developer.
-There are two kinds of rooms in appwarp cloud (differ in their lifetime) 
-1. Static room
+
+The **maxUsers** property of a room determines how many users a room can accomodate concurrently. If a room is full, and a user tries to join it, the room join request will fail.
+ 
+The **room name** property can be used by developers to give a user friendly display name associated with the room. 
+
+The **room owner** property of a room can be used by developers to manage access to a room based on the locally connected user. For example only if the current user is the same as the owner of a room - allow it to delete the room. The implementation and usage of this room owner property is up to the developer.
+
+There are two kinds of rooms in appwarp cloud (differ in their lifetime).
+
+### 1. Static room
+
 These are the rooms that the developer can create from inside [AppHQ](http://apphq.shephertz.com) console (developer dashboard). Such rooms will **never get automatically destroyed** unless the developer deletes them through the console. These are particularly useful when you have a fixed number of rooms in your game.
-2. Dynamic room
+
+### 2. Dynamic room
+
 These are the rooms that are created by invoking the create room client SDK api. Such rooms **will automatically get destroyed** when the last joined user in such a room will leave. Or if a room is created and no one joins it for 60 seconds.
+
+Once users have joined a room, they can use APIs to send string based chat messages or byte array update peers. These apis result in a broadcast of the message to all users that have subscribed to the room. These apis are where you build the realtime multiplayer interactions for example sending each other your players coordinates, moves etc.
+
+**Difference between joining and subscribing a room**
+
+When a user joins a room, it becomes a part of it, i.e. it can interact with other players in that room by sending chat messages and update peers. But to be able to receive notifications for such actions from other players, a user needs to subscribe to that room.
+
+This differentiation gives you another feature where in a user can observe a rooms events like a **spectator** without actually taking part in the game room.
+
+### Lobby
+
+A lobby is a special kind of room which is automatically created when your app is created. It can be used to build experiences where users can hang around and chat with each other without actively playing in one of the game rooms and still being connected to your game in AppWarp. So if a user is unable to find a room to play in or is waiting for one of its buddies to join - he/she can wait in the lobby. Subscribing to a lobby is different than subscribing to a room. When a user subscribes to a lobby - it will in addition to the lobby specific notifications, also receive user join/leave and create/delete notifications from all other rooms as well. This is much like how in a real home, if you are in the lobby - you can see who is leaving and entering in the adjacent rooms.
+
+Similar to rooms, a user can not simultaneously be joined to a room and a lobby. If a user is joined to a lobby and then joins a room, it will be removed from the lobby.
