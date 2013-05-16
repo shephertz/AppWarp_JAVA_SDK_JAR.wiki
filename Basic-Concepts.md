@@ -1,5 +1,6 @@
-* [initialize](Basic-Concepts#appwarp-introduction)
-* [rooms](Basic-Concepts#rooms)
+* [Introduction](Basic-Concepts#appwarp-introduction)
+* [Rooms](Basic-Concepts#rooms)
+* [Together with App42](Basic-Concepts#using_app42_cloud_together_with_appwarp)
 
 ### AppWarp Introduction
 
