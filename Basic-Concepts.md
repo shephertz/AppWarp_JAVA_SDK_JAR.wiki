@@ -1,3 +1,5 @@
+* [initialize](Basic-Concepts#appwarp-introduction)
+* [rooms](Basic-Concepts#rooms)
 
 ### AppWarp Introduction
 
