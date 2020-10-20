@@ -8,7 +8,7 @@ In order to use the various functions available, you will have to initialize and
 
 [**Getting your apikey and secret key**](https://github.com/shephertz/AppWarp_JAVA_SDK_JAR/wiki/Using-AppHQ) 
 
-```html
+```java
    	WarpClient.initialize("Your API Key", "Your Secret Key"); 
 ```
 
@@ -19,7 +19,7 @@ After initialization, it is recommended that you implement and add a request lis
 * Room Request Listener
 * Notification Listener 
 
-```html
+```java
     WarpClient myGame = WarpClient.getInstance();  
     myGame.addConnectionRequestListener(new MyConnectionListener());  
     myGame.connectWithUserName("Jonathan");  
@@ -29,7 +29,7 @@ The connection request listener callback will be invoked once the connection wit
             you can go ahead and call the room/lobby APIs of your app zone. Note that two
             users can not be connected to the online application simultaneously. Here is a simple implementation of a request listener. 
 
-```javascript
+```java
 public class ConListen implements ConnectionRequestListener{
     
     @Override
@@ -48,33 +48,33 @@ public class ConListen implements ConnectionRequestListener{
 **addZoneRequestListener :** Add your listener object on which callbacks will be invoked when
       a response from the server is received for Zone level requests like
       create/deleteRoom, User requests etc.
-```javascript
+```java
 public void addZoneRequestListener(ZoneRequestListener listener)
 ```
 
 **addRoomRequestListener :**   add your listener object on which callbacks will be invoked when
       a response from the server is received for Room requests like
       join/leaveRoom, subscribe/unsubscribeRoom and getLiveRoomInfo
-```javascript
+```java
 public void addRoomRequestListener(RoomRequestListener listener)
 ```
 
 **addLobbyRequestListener :**  add your listener object on which callbacks will be invoked when
       a response from the server is received for Lobby requests like
       join/leaveLobby, subscribe/unsubscribeLobby and getLiveLobbyInfo.
-```javascript
+```java
 public void addLobbyRequestListener(LobbyRequestListener listener)
 ```
 
 **addNotificationRequestListener :**   add your listener object on which callbacks will be invoked when
       a notification is received from the server for any resource that has
       been subscribed to.	
-```javascript
+```java
 public void addNotificationListener(NotifyListener listener)
 ```
 
 **Result Codes :** These can be retrieved when an event callback is invoked from the event instance.
-```javascript
+```java
     byte SUCCESS = 0;    
     byte AUTH_ERROR = 1;    
     byte RESOURCE_NOT_FOUND = 2;    
